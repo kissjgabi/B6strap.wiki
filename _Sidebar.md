@@ -3,10 +3,6 @@
 
 ***
 
-# B6strap for beginners
-
-## In the beginner directory are the components of the BOOTSTRAP
-
 ### Alerts
 ### Badges
 ### Breadcrumb
