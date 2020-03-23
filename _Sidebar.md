@@ -1,6 +1,7 @@
 [Home](https://github.com/kissjgabi/B6strap/wiki/Home)
 ***
-![](https://github.com/kissjgabi/B6strap/blob/master/beginner/bootstrap-solid.svg)
+
+![B8T](https://github.com/kissjgabi/B6strap/blob/master/beginner/bootstrap-solid.svg)
 
 ***
 
