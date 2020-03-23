@@ -1,4 +1,4 @@
-[# Home](https://github.com/kissjgabi/B6strap/wiki/_Home)
+[# Home](https://github.com/kissjgabi/B6strap/wiki/Home)
 ***
 ![](https://github.com/kissjgabi/B6strap/blob/master/beginner/bootstrap-solid.svg)
 
